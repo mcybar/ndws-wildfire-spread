@@ -1,0 +1,12 @@
+sp_ctl_s0	{"aug":"h","mask_centre":2,"select":"band","seed":0}
+sp_band_s0	{"aug":"h","mask_centre":2,"select":"band","target":"band","seed":0}
+sp_ctl_s1	{"aug":"h","mask_centre":2,"select":"band","seed":1}
+sp_band_s1	{"aug":"h","mask_centre":2,"select":"band","target":"band","seed":1}
+sp_bandw_s0	{"aug":"h","mask_centre":2,"select":"band","band_w":0.2,"seed":0}
+sp_band10_s0	{"aug":"h","mask_centre":2,"select":"band","target":"band10","seed":0}
+sp_band_hv_s0	{"aug":"hv","mask_centre":2,"select":"band","target":"band","seed":0}
+sp_band_noaug_s0	{"aug":"none","mask_centre":2,"select":"band","target":"band","seed":0}
+sp_band_geo_s0	{"aug":"h","feats":["geo"],"mask_centre":2,"select":"band","target":"band","seed":0}
+sp_band_e25_s0	{"aug":"h","mask_centre":2,"select":"band","target":"band","epochs":25,"seed":0}
+sp_nca_s0	{"model":"nca","K":8,"hid":24,"clip":1.0,"aug":"h","mask_centre":2,"select":"band","target":"band","seed":0}
+sp_ncahyb_s0	{"model":"ncahyb","K":4,"hid":24,"clip":1.0,"aug":"h","mask_centre":2,"select":"band","target":"band","seed":0}

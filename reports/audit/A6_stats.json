@@ -1,0 +1,423 @@
+{
+  "train": {
+    "n_tiles": 14979,
+    "input_shape": [
+      14979,
+      12,
+      64,
+      64
+    ],
+    "input_dtype": "float16",
+    "frame": "row0=north (flipped from HF mirror, D-015)",
+    "channels": {
+      "elevation": {
+        "min": 0.0,
+        "max": 3140.0,
+        "mean": 895.2641112107732,
+        "std": 838.8359412593957
+      },
+      "pdsi": {
+        "min": -6.1015625,
+        "max": 7.8984375,
+        "mean": -0.7726078194616173,
+        "std": 2.4391125280597667
+      },
+      "NDVI": {
+        "min": -9568.0,
+        "max": 9968.0,
+        "mean": 5350.680323668957,
+        "std": 2185.2188480821983
+      },
+      "pr": {
+        "min": 0.0,
+        "max": 44.5,
+        "mean": 0.3245614255593485,
+        "std": 1.5322359425615575
+      },
+      "sph": {
+        "min": 0.0,
+        "max": 0.08551025390625,
+        "mean": 0.006526339263782705,
+        "std": 0.003735403225101107
+      },
+      "th": {
+        "min": 0.0,
+        "max": 360.0,
+        "mean": 198.94313306509682,
+        "std": 71.71397562599415
+      },
+      "tmmn": {
+        "min": 253.25,
+        "max": 299.0,
+        "mean": 282.7722328451401,
+        "std": 7.419397065182234
+      },
+      "tmmx": {
+        "min": 253.25,
+        "max": 315.0,
+        "mean": 298.63337348231533,
+        "std": 7.883868221481142
+      },
+      "vs": {
+        "min": 0.0,
+        "max": 10.0,
+        "mean": 3.6186434939417618,
+        "std": 1.3138324275989792
+      },
+      "erc": {
+        "min": 0.0,
+        "max": 106.0,
+        "mean": 53.45699641901685,
+        "std": 25.05937407568508
+      },
+      "population": {
+        "min": 0.0,
+        "max": 2534.0,
+        "mean": 28.842264279919384,
+        "std": 182.59932785781658
+      },
+      "PrevFireMask": {
+        "min": -1.0,
+        "max": 1.0,
+        "mean": -0.0027228549657019826,
+        "std": 0.13831191558360623
+      }
+    },
+    "previous_fire_px": 503555,
+    "previous_unknown_pct": 1.0930227448636425,
+    "previous_fire_size": {
+      "quantiles": {
+        "min": 1.0,
+        "q25": 3.0,
+        "median": 9.0,
+        "q75": 36.0,
+        "max": 701.0
+      },
+      "bins": [
+        "0",
+        "1-5",
+        "6-20",
+        "21-100",
+        ">100"
+      ],
+      "counts": [
+        0,
+        5541,
+        4351,
+        3770,
+        1317
+      ]
+    },
+    "test_labels_sealed": false,
+    "fire_px": 658270,
+    "known_px": 59913073,
+    "fire_pct_known": 1.0987084571676033,
+    "unknown_pct": 2.348520676342713,
+    "fire_size": {
+      "quantiles": {
+        "min": 0.0,
+        "q25": 6.0,
+        "median": 17.0,
+        "q75": 50.0,
+        "max": 952.0
+      },
+      "bins": [
+        "0",
+        "1-5",
+        "6-20",
+        "21-100",
+        ">100"
+      ],
+      "counts": [
+        1706,
+        1956,
+        4538,
+        4980,
+        1799
+      ]
+    },
+    "growing_tiles": 8701,
+    "shrinking_tiles": 5586,
+    "unchanged_tiles": 692,
+    "growth_comparison": "area difference on pixels observed in both masks",
+    "crop45": {
+      "side_px": 45,
+      "fire_px": 658270,
+      "lost_fire_px": 90563,
+      "lost_pct": 13.757728591611345,
+      "convention": "original pixel centres in rotated centred half-open square",
+      "frame": "row0=north (flipped from HF mirror, D-015)"
+    }
+  },
+  "val": {
+    "n_tiles": 1877,
+    "input_shape": [
+      1877,
+      12,
+      64,
+      64
+    ],
+    "input_dtype": "float16",
+    "frame": "row0=north (flipped from HF mirror, D-015)",
+    "channels": {
+      "elevation": {
+        "min": 0.0,
+        "max": 3140.0,
+        "mean": 918.752150050363,
+        "std": 861.6444222852531
+      },
+      "pdsi": {
+        "min": -6.1015625,
+        "max": 7.8984375,
+        "mean": 0.0033593878610685794,
+        "std": 2.6826526497163683
+      },
+      "NDVI": {
+        "min": -9472.0,
+        "max": 9944.0,
+        "mean": 4839.668639648958,
+        "std": 2202.253312126893
+      },
+      "pr": {
+        "min": 0.0,
+        "max": 44.5,
+        "mean": 0.34645202103131606,
+        "std": 1.8720805392755522
+      },
+      "sph": {
+        "min": 0.0,
+        "max": 0.0214691162109375,
+        "mean": 0.006217255702295098,
+        "std": 0.003402468977455527
+      },
+      "th": {
+        "min": 0.0,
+        "max": 360.0,
+        "mean": 193.06221870198394,
+        "std": 71.2045450325871
+      },
+      "tmmn": {
+        "min": 253.25,
+        "max": 299.0,
+        "mean": 282.9904615252845,
+        "std": 7.1127826655047395
+      },
+      "tmmx": {
+        "min": 253.25,
+        "max": 315.0,
+        "mean": 298.89319959751265,
+        "std": 8.117159983594462
+      },
+      "vs": {
+        "min": 0.0,
+        "max": 10.0,
+        "mean": 3.87179423236627,
+        "std": 1.4355999625230995
+      },
+      "erc": {
+        "min": 0.0,
+        "max": 106.0,
+        "mean": 54.04226212392277,
+        "std": 26.0998085682725
+      },
+      "population": {
+        "min": 0.0,
+        "max": 2534.0,
+        "mean": 27.250374664943458,
+        "std": 177.7667961536332
+      },
+      "PrevFireMask": {
+        "min": -1.0,
+        "max": 1.0,
+        "mean": -0.004355120163492275,
+        "std": 0.15343222833946057
+      }
+    },
+    "previous_fire_px": 73827,
+    "previous_unknown_pct": 1.395776796417155,
+    "previous_fire_size": {
+      "quantiles": {
+        "min": 1.0,
+        "q25": 3.0,
+        "median": 9.0,
+        "q75": 43.0,
+        "max": 633.0
+      },
+      "bins": [
+        "0",
+        "1-5",
+        "6-20",
+        "21-100",
+        ">100"
+      ],
+      "counts": [
+        0,
+        675,
+        517,
+        429,
+        256
+      ]
+    },
+    "test_labels_sealed": false,
+    "fire_px": 102594,
+    "known_px": 7500385,
+    "fire_pct_known": 1.3678497837111028,
+    "unknown_pct": 2.4427979946390517,
+    "fire_size": {
+      "quantiles": {
+        "min": 0.0,
+        "q25": 6.0,
+        "median": 19.0,
+        "q75": 59.0,
+        "max": 848.0
+      },
+      "bins": [
+        "0",
+        "1-5",
+        "6-20",
+        "21-100",
+        ">100"
+      ],
+      "counts": [
+        204,
+        223,
+        545,
+        577,
+        328
+      ]
+    },
+    "growing_tiles": 1085,
+    "shrinking_tiles": 720,
+    "unchanged_tiles": 72,
+    "growth_comparison": "area difference on pixels observed in both masks",
+    "crop45": {
+      "side_px": 45,
+      "fire_px": 102594,
+      "lost_fire_px": 14737,
+      "lost_pct": 14.364387780961849,
+      "convention": "original pixel centres in rotated centred half-open square",
+      "frame": "row0=north (flipped from HF mirror, D-015)"
+    }
+  },
+  "test": {
+    "n_tiles": 1689,
+    "input_shape": [
+      1689,
+      12,
+      64,
+      64
+    ],
+    "input_dtype": "float16",
+    "frame": "row0=north (flipped from HF mirror, D-015)",
+    "channels": {
+      "elevation": {
+        "min": 0.0,
+        "max": 3140.0,
+        "mean": 957.0831370379108,
+        "std": 854.2253063754669
+      },
+      "pdsi": {
+        "min": -6.1015625,
+        "max": 7.8984375,
+        "mean": -1.2760472436884365,
+        "std": 2.3630778751396546
+      },
+      "NDVI": {
+        "min": -9376.0,
+        "max": 9920.0,
+        "mean": 5334.297960551269,
+        "std": 2124.4982774898854
+      },
+      "pr": {
+        "min": 0.0,
+        "max": 27.75,
+        "mean": 0.42330746343248726,
+        "std": 1.6732956384856037
+      },
+      "sph": {
+        "min": 0.0,
+        "max": 0.028533935546875,
+        "mean": 0.00622876433587659,
+        "std": 0.0034840743041027102
+      },
+      "th": {
+        "min": 0.0,
+        "max": 360.0,
+        "mean": 199.42012737640894,
+        "std": 76.13018143557436
+      },
+      "tmmn": {
+        "min": 253.25,
+        "max": 299.0,
+        "mean": 282.2188182625282,
+        "std": 6.99296931919437
+      },
+      "tmmx": {
+        "min": 253.25,
+        "max": 315.0,
+        "mean": 298.1543801704619,
+        "std": 7.957081660350413
+      },
+      "vs": {
+        "min": 0.0,
+        "max": 10.0,
+        "mean": 3.6360832497239324,
+        "std": 1.1568727712502491
+      },
+      "erc": {
+        "min": 0.0,
+        "max": 106.0,
+        "mean": 54.511541107601076,
+        "std": 25.67721367783355
+      },
+      "population": {
+        "min": 0.0,
+        "max": 2534.0,
+        "mean": 23.5342942225577,
+        "std": 159.2383340333697
+      },
+      "PrevFireMask": {
+        "min": -1.0,
+        "max": 1.0,
+        "mean": -0.0029285311204854943,
+        "std": 0.14747931972074188
+      }
+    },
+    "previous_fire_px": 65135,
+    "previous_unknown_pct": 1.2343628580150976,
+    "previous_fire_size": {
+      "quantiles": {
+        "min": 1.0,
+        "q25": 3.0,
+        "median": 10.0,
+        "q75": 48.0,
+        "max": 515.0
+      },
+      "bins": [
+        "0",
+        "1-5",
+        "6-20",
+        "21-100",
+        ">100"
+      ],
+      "counts": [
+        0,
+        625,
+        437,
+        433,
+        194
+      ]
+    },
+    "test_labels_sealed": true,
+    "fire_px": null,
+    "known_px": null,
+    "fire_pct_known": null,
+    "unknown_pct": null,
+    "fire_size": null,
+    "growing_tiles": null,
+    "shrinking_tiles": null,
+    "unchanged_tiles": null,
+    "crop45": null,
+    "labels_deferred_reason": "test labels sealed until make_tables.py after TEST-UNSEAL"
+  }
+}

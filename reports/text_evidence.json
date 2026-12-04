@@ -1,0 +1,52 @@
+{
+ "description": "Exact excerpts of retained development reader outputs, not newly rerun experiments. Original paths below describe the development checkout; the inputs and full outputs are not distributed.",
+ "centre_probe": {
+  "original_source": "climb/centre_probe.json",
+  "producer": "climb/centre_probe.py (development-only reader)",
+  "position_prior_only_AP": 0.163,
+  "P(y=1) at (32,31) train/val": [0.846, 0.852]
+ },
+ "shift_probe": {
+  "original_source": "climb/shift_probe.json",
+  "producer": "analysis/shift_probe.py (originally climb/shift_probe.py)",
+  "description": "Exact unshifted and four-rows-down AP fields for the three crop-trained controls; other shifts omitted.",
+  "cr_A_s1": {"0,0": 0.2396, "4,0": 0.2318},
+  "cr_A_s2": {"0,0": 0.2323, "4,0": 0.224},
+  "cr_A_s3": {"0,0": 0.2319, "4,0": 0.2141}
+ },
+ "ext_locations": {
+  "original_source": "data/ext/ext_clean_log.json",
+  "producer": "analysis/build_ext.py (originally climb/build_ext.py)",
+  "description": "Location-overlap counts only. This retained log has kept=4470, not the later historical cleaned count 3849; it is not evidence for na.clean.",
+  "n_ext": 51388,
+  "overlap_ndws_valtest": 46918
+ },
+ "ext_copies": {
+  "original_source": "climb/PROGRESS.md:33, external-data audit finding 6",
+  "producer": "analysis/ext_copies.py (originally climb/ext_copies.py), console counts retained in the development log",
+  "description": "The original log reports test 729/1689 verbatim tile-day copies. Only NDWS test inputs were read by this audit.",
+  "test_copies": 729,
+  "test_tiles": 1689
+ },
+ "ext_r5": {
+  "original_source": "climb/r5runs/{R5np,R5npx}/s{0,1,2}/metrics.json#/val/ap_pooled",
+  "producer": "analysis/r5_ext.py (originally climb/r5_ext.py)",
+  "description": "Exact full-validation old-metric AP, ordered by seed 0,1,2. No-population control versus no-population model with cleaned extension tiles.",
+  "R5np": [0.3109999904146735, 0.3107993169253935, 0.31493248053413336],
+  "R5npx": [0.30347791117351774, 0.30710539845259494, 0.3159534652836967]
+ },
+ "mndws": {
+  "original_source": "data/mndws/mndws_{train,eval,test}_audit.json",
+  "producer": "analysis/mndws_overlap.py (originally climb/mndws_overlap.py)",
+  "description": "Exact count fields, not the full metadata. These cover the 46 available TFRecords, not the complete upstream release.",
+  "train": {"n": 6933, "location_match_valtest": 2635, "same_fire_dropped": 1183, "flat_dropped": 51, "kept": 5703},
+  "eval": {"n": 4301, "location_match_valtest": 1776, "same_fire_dropped": 969, "flat_dropped": 44, "kept": 3303},
+  "test": {"n": 6196, "location_match_valtest": 2800, "same_fire_dropped": 1374, "flat_dropped": 25, "kept": 4805}
+ },
+ "r5_train_band": {
+  "original_source": "reports/spread/r5_train_val_band.json, s0_best_model through s4_best_model, array index 2",
+  "producer": "development saved-map training/validation band read; reader command not retained",
+  "description": "Exact selected-checkpoint training centre-masked band AP fields. The paper's dev comparison is the paired five-seed val_confirm mean from reports/spread/val_rows.json, not the full-val fields in this original output.",
+  "selected_train": [0.29388364662795186, 0.3006836757608412, 0.34253928791490745, 0.3554209972027912, 0.38907568921940194]
+ }
+}

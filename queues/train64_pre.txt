@@ -1,0 +1,4 @@
+# mNDWS pretraining (VIIRS labels, 1 km 32x32, leak-audited). selection on NDWS val_search band (48x48 windows).
+pre_mndws_s1	{"aug":"hv","select":"band","target":"band","crop":48,"data":"mndws","epochs":15,"tta":"hv","seed":1}
+pre_mndws_s2	{"aug":"hv","select":"band","target":"band","crop":48,"data":"mndws","epochs":15,"tta":"hv","seed":2}
+pre_mndws_s3	{"aug":"hv","select":"band","target":"band","crop":48,"data":"mndws","epochs":15,"tta":"hv","seed":3}

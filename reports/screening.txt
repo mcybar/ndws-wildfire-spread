@@ -1,0 +1,3 @@
+Reported exploratory fire-blind gradient-boosting checks (analysis/leak_gbm.py).
+A fire-blind version of it (covariates only) still scores 0.284
+the same fire-blind GBM fit on train scores 0.030 on val (base rate 0.014)

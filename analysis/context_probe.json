@@ -1,0 +1,28 @@
+{
+ "A_crop_trained": {
+  "window_input": [
+   0.2402,
+   0.23,
+   0.2359
+  ],
+  "full_input": [
+   0.2396,
+   0.2323,
+   0.2319
+  ],
+  "mean_gain_full_minus_window": -0.0008
+ },
+ "bandhv_full_trained": {
+  "window_input": [
+   0.2257,
+   0.22,
+   0.2266
+  ],
+  "full_input": [
+   0.2652,
+   0.2547,
+   0.2671
+  ],
+  "mean_gain_full_minus_window": 0.0382
+ }
+}

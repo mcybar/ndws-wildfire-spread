@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "git_sha": "2af0cf94692b1f6f4639c1e773e3c0d990b67f5f",
+  "cmd": [
+   "scripts/p6_infer.py",
+   "--split",
+   "val"
+  ],
+  "device": "mps",
+  "created": "2026-11-22 19:44:57",
+  "n_tiles": 1877,
+  "limit": 0.002
+ },
+ "members": {
+  "climb/runs/fin_bandhv_s1": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.4855862855911255,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    11,
+    16,
+    22
+   ]
+  },
+  "climb/runs/fin_bandhv_s2": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.4420521855354309,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    20,
+    17,
+    21
+   ]
+  },
+  "climb/runs/fin_bandhv_s3": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.49333542585372925,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    13,
+    11,
+    15
+   ]
+  },
+  "climb/runs/fin_bandhv_s4": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.439137727022171,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    15,
+    17,
+    11
+   ]
+  },
+  "climb/runs/fin_bandhv_s5": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.5287397503852844,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    15,
+    11,
+    10
+   ]
+  },
+  "climb/runs/fin_cr25_s1": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.32023170590400696,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    24,
+    25,
+    18
+   ]
+  },
+  "climb/runs/fin_cr25_s2": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.49679476022720337,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    5,
+    11,
+    7
+   ]
+  },
+  "climb/runs/fin_cr25_s3": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.48013585805892944,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    14,
+    10,
+    15
+   ]
+  },
+  "climb/runs/fin_cr25_s4": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.5034795999526978,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    19,
+    9,
+    10
+   ]
+  },
+  "climb/runs/fin_cr25_s5": {
+   "val_repro_max_abs": 0.000244140625,
+   "val_repro_best_max_abs": 0.000244140625,
+   "top3_vs_best_max_abs": 0.5350770950317383,
+   "state0_is_model_pt": true,
+   "n_states": 3,
+   "top_eps": [
+    17,
+    20,
+    18
+   ]
+  }
+ }
+}

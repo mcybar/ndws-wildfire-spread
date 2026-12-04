@@ -1,0 +1,8 @@
+r34_imnet_x2	{"model":"resnet34","weights":"imagenet","scale":2,"epochs":20,"lr":5e-4}
+focal2	{"focal":2,"alpha":3}
+r34_imnet_x2_s1	{"model":"resnet34","weights":"imagenet","scale":2,"epochs":20,"lr":5e-4,"seed":1}
+focal2_s1	{"focal":2,"alpha":3,"seed":1}
+base_s1	{"seed":1}
+r34_imnet_x2_s2	{"model":"resnet34","weights":"imagenet","scale":2,"epochs":20,"lr":5e-4,"seed":2}
+focal2_s2	{"focal":2,"alpha":3,"seed":2}
+base_s2	{"seed":2}

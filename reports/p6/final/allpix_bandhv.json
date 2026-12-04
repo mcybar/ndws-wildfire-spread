@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "git_sha": "8398426fd02910b919e7a28bcec93afb55f1651e",
+  "cmd": [
+   "scripts/p6_bandhv_allpix.py"
+  ],
+  "device": "mps",
+  "created": "2026-12-03 18:38:33",
+  "n_train": 14979,
+  "val_repro_max_abs": {
+   "climb/runs/fin_bandhv_s1": 0.000244140625,
+   "climb/runs/fin_bandhv_s2": 0.000244140625,
+   "climb/runs/fin_bandhv_s3": 0.000244140625,
+   "climb/runs/fin_bandhv_s4": 0.000244140625,
+   "climb/runs/fin_bandhv_s5": 0.000244140625
+  }
+ },
+ "frames": {
+  "ALLPIX": {
+   "bandhv_ens": {
+    "full64": {
+     "confirm": {
+      "ap": 0.01177947790930307,
+      "keras_pr_auc": 0.011767904107487457,
+      "n_pos": 55476,
+      "base_rate": 0.014796247541893496
+     },
+     "test": {
+      "ap": 0.010415578959397723,
+      "keras_pr_auc": 0.010404309578461727,
+      "n_pos": 84331,
+      "base_rate": 0.012534894917266661
+     },
+     "train": {
+      "ap": 0.0320854811209734,
+      "keras_pr_auc": 0.03206420032648022,
+      "n_pos": 658270,
+      "base_rate": 0.010987084571676034
+     }
+    },
+    "crop32": {
+     "confirm": {
+      "ap": 0.03179521537487554,
+      "keras_pr_auc": 0.031756388144343235,
+      "base_rate": 0.03232029384249135,
+      "keras_pr_auc_sd": 0.0004554828777455065
+     },
+     "test": {
+      "ap": 0.02825848430933665,
+      "keras_pr_auc": 0.02823897292920179,
+      "base_rate": 0.02783803058537716,
+      "keras_pr_auc_sd": 0.0008774791064339949
+     },
+     "train": {
+      "ap": 0.0527308074105305,
+      "keras_pr_auc": 0.0527004076880583,
+      "base_rate": 0.025403471463926935,
+      "keras_pr_auc_sd": 0.00034161732178737393
+     }
+    }
+   }
+  }
+ }
+}

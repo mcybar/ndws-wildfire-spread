@@ -1,0 +1,5 @@
+row: R10a
+angle_mode: random
+extra_channel: advect
+advect_c: null
+advect_steps: 5

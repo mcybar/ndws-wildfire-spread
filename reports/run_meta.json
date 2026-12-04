@@ -1,0 +1,110 @@
+{
+ "producer": "python -m scripts.snapshot_run_meta",
+ "sources": {
+  "runs/R5/s0/metrics.json": {
+   "params": 1930177,
+   "wall_s": 1548.0602862079977,
+   "device": "mps",
+   "epochs": 25,
+   "config": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64
+   }
+  },
+  "climb/runs/cap_ref_s1/metrics.json": {
+   "params": 1929601,
+   "wall": 624
+  },
+  "climb/runs/cap_w16_s1/metrics.json": {
+   "params": 484033,
+   "wall": 391
+  },
+  "climb/runs/cap_w48_s1/metrics.json": {
+   "params": 4336705,
+   "wall": 1526
+  },
+  "climb/runs/cap_w64_s1/metrics.json": {
+   "params": 7705345,
+   "wall": 1753
+  },
+  "climb/runs/cap_d3_s1/metrics.json": {
+   "params": 469761,
+   "wall": 685
+  },
+  "climb/runs/cap_d5_s1/metrics.json": {
+   "params": 7765633,
+   "wall": 904
+  },
+  "climb/runs/cap_d6_s1/metrics.json": {
+   "params": 31103105,
+   "wall": 1116
+  },
+  "climb/runs/cap_nonorm_s1/metrics.json": {
+   "params": 1928193,
+   "wall": 665
+  },
+  "climb/runs/cap_gn_s1/metrics.json": {
+   "params": 1929601,
+   "wall": 681
+  },
+  "climb/runs/cap_ln_s1/metrics.json": {
+   "params": 1929601,
+   "wall": 677
+  },
+  "runs/R3/s0/metrics.json": {
+   "params": 109,
+   "wall_s": 18.77112095800112,
+   "device": "cpu",
+   "epochs": 0
+  },
+  "runs/R4/s0/metrics.json": {
+   "params": 44321,
+   "wall_s": 501.5036693330039,
+   "device": "mps",
+   "epochs": 25
+  },
+  "runs/R11/s0/metrics.json": {
+   "params": 1963713,
+   "wall_s": 1773.6358314589888,
+   "device": "mps",
+   "epochs": 25
+  },
+  "runs/R12/s0/metrics.json": {
+   "params": 1930242,
+   "wall_s": 2816.959420166997,
+   "device": "mps",
+   "epochs": 25
+  },
+  "runs/R13/s0/metrics.json": {
+   "params": 1947873,
+   "wall_s": 3688.36525004101,
+   "device": "mps",
+   "epochs": 25
+  },
+  "climb/runs/sp_nca_s0/metrics.json": {
+   "params": 56801,
+   "wall": 725
+  },
+  "climb/runs/r34_imnet_x2/metrics.json": {
+   "params": 24464593,
+   "wall": 2057
+  },
+  "conn/data/filter_stats.json": {
+   "train": {
+    "tiles": 14979,
+    "positives": 658270,
+    "spotting": 124565,
+    "frac": 0.18923086271590683,
+    "tiles_with_spotting": 7837
+   },
+   "val": {
+    "tiles": 1877,
+    "positives": 102594,
+    "spotting": 25662,
+    "frac": 0.2501315866424937,
+    "tiles_with_spotting": 1022
+   }
+  }
+ }
+}

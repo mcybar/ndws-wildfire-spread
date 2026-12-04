@@ -1,0 +1,6 @@
+val (selection set); mean ± sample std; 95% paired fire-group cluster bootstrap B=2000, RNG=0. One group draw shared by both arms and every paired seed; fixed paired seed mean. Frozen validation quantile bins; max histogram AP error=0.00083562. Exact sklearn AP metric columns and full-set paired deltas; histogram bootstrap CIs and stratum deltas; tile CIs are appendix estimates. DAE shared defined intersection n=330; oracle k is observed annulus new-fire count. Growing means ≥5 observed new pixels; shrinking is its complement, including stable/no-growth tiles. Exploratory architecture and quick-win rows: designed after seed-0 results. Exploratory: uncorrected, hypothesis-generating. R3 ECE/Brier: balanced-sample probabilities. Row tags apply to descriptive metric cells; contrast cells have their own tags. Only R7−R6 and R7−R7b AP contrasts are primary; S1/S2 secondary; other endpoints exploratory. Holm over S1/S2 only; 97.5%/95% adjusted intervals.
+
+| endpoint | tag | R7 minus R6 [adjusted CI] | bootstrap p | Holm p | CI level | reject |
+| --- | --- | --- | --- | --- | --- | --- |
+| S1 | secondary | -0.0079 [-0.0208, +0.0083] | 0.25 | 0.5 | 0.975 | False |
+| S2 | secondary | +0.0041 [-0.0110, +0.0197] | 0.663 | 0.663 | 0.95 | False |

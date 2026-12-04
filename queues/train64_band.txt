@@ -1,0 +1,12 @@
+sp2_ctl_s1	{"aug":"h","select":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":1}
+sp2_band_s1	{"aug":"h","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":1}
+sp2_bandhv_s1	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":1}
+sp2_ctlhv_s1	{"aug":"hv","select":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":1}
+sp2_ctl_s2	{"aug":"h","select":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":2}
+sp2_band_s2	{"aug":"h","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":2}
+sp2_bandhv_s2	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":2}
+sp2_ctlhv_s2	{"aug":"hv","select":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":2}
+sp2_ctl_s3	{"aug":"h","select":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":3}
+sp2_band_s3	{"aug":"h","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":3}
+sp2_bandhv_s3	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":3}
+sp2_ctlhv_s3	{"aug":"hv","select":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":3}

@@ -1,0 +1,6 @@
+# crop-trained A at the full bandhv recipe (25 ep), seeds 1-5 to match the final bandhv 5-seed ensemble; read on the fixed 48x48 val_confirm windows
+cr25_A_s1	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":1}
+cr25_A_s2	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":2}
+cr25_A_s3	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":3}
+cr25_A_s4	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":4}
+cr25_A_s5	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":5}

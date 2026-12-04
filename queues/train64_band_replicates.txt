@@ -1,0 +1,6 @@
+sp_band_nomask_s0	{"aug":"h","select":"band","target":"band","seed":0}
+sp_band_hv_nomask_s0	{"aug":"hv","select":"band","target":"band","seed":0}
+sp_ctl_nomask_s0	{"aug":"h","select":"band","seed":0}
+sp_ncahyb_s1	{"model":"ncahyb","K":4,"hid":24,"clip":1.0,"aug":"h","mask_centre":2,"select":"band","target":"band","seed":1}
+sp_band_nomask_s1	{"aug":"h","select":"band","target":"band","seed":1}
+sp_ctl_nomask_s1	{"aug":"h","select":"band","seed":1}

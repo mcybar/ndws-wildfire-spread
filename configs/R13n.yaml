@@ -1,0 +1,4 @@
+row: R13n
+model: p4_unet_north
+angle_mode: none
+seeds: [0, 1, 2]

@@ -1,0 +1,21 @@
+model: small_unet
+angle_mode: none
+angle_kwargs: {}
+extra_channel: none
+wind_channels: vector
+drop_ndvi: false
+canvas: 96
+batch_size: 64
+epochs: 25
+alpha: 1
+lr: 0.001
+min_lr: 1.0e-05
+weight_decay: 0.0001
+dropout: 0
+flips: true
+amp: true
+seeds:
+- 0
+- 1
+- 2
+row: R5np

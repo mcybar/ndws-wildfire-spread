@@ -1,0 +1,4 @@
+row: R4
+angle_mode: randrot90
+model: huot_ae
+dropout: 0.1

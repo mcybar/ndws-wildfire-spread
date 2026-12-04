@@ -1,0 +1,293 @@
+{
+ "years": {
+  "text": "2012–2020",
+  "producer": "NDWS release documentation",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[years], quoting summary.html: NDWS, 18,545 tiles (2012–2020)",
+  "note": "Archival dataset coverage quotation; original release metadata is external."
+ },
+ "new.share": {
+  "text": "41",
+  "producer": "historical target decomposition read",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[new.share], quoting summary.html: On dev only 41% of next-day fire pixels are new spread within 5 km",
+  "note": "Archival; raw decomposition output was not retained. val_rows.json has no positive-count denominator from which to derive this share."
+ },
+ "band.rate": {
+  "text": "8.5",
+  "producer": "scripts/spread_eval.py",
+  "artifact": "reports/spread/val_rows.json",
+  "pointer": "/R5/ens/main/full/base_rate",
+  "scale": 100,
+  "fmt": ".1f",
+  "note": "Unmasked-band full-validation prevalence, percent.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "far.rate": {
+  "text": "0.3",
+  "producer": "historical target decomposition read",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[far.rate], quoting summary.html: positive rate 8.5% on both train and dev (0.3% beyond 5 km)",
+  "note": "Archival; raw beyond-5-km prevalence output was not retained."
+ },
+ "centre.p": {
+  "text": "0.85",
+  "producer": "development climb/centre_probe.py",
+  "artifact": "reports/text_evidence.json",
+  "pointer": "/centre_probe/P(y=1) at (32,31) train~1val/1",
+  "fmt": ".2f",
+  "note": "Rounded validation centre-pixel prevalence from the exact retained reader excerpt.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "prior.ap": {
+  "text": "0.163",
+  "producer": "development climb/centre_probe.py",
+  "artifact": "reports/text_evidence.json",
+  "pointer": "/centre_probe/position_prior_only_AP",
+  "fmt": ".3f",
+  "note": "Position-only prior AP from the exact retained reader excerpt.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "shift.crop": {
+  "text": "−0.011",
+  "producer": "analysis/shift_probe.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": "+.3f",
+  "note": "Mean cr_A_s1..s3 four-rows-down AP minus unshifted AP, shift_probe fields 4,0 and 0,0.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "na.test": {
+  "text": "43",
+  "producer": "analysis/ext_copies.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": ".0f",
+  "note": "100 times ext_copies/test_copies divided by test_tiles; historical console counts retained in the original development log.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "na.loc": {
+  "text": "91",
+  "producer": "analysis/build_ext.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": ".0f",
+  "note": "100 times ext_locations/overlap_ndws_valtest divided by n_ext.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "na.clean": {
+  "text": "3,849",
+  "producer": "analysis/build_ext.py and analysis/ext_copies.py",
+  "artifact": null,
+  "original_source": "Development climb/PROGRESS.md:33, finding 6: after dropping val/test-location overlaps and verbatim train copies, 3,849 new tiles remain; repeated in scripts/p6_report.py:T[na.clean]",
+  "note": "Archival; external inputs and final cleaning output are not distributed. The retained earlier ext_clean_log.json says kept=4470 and cannot support this later count."
+ },
+ "na.d": {
+  "text": "−0.003",
+  "producer": "analysis/r5_ext.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": "+.3f",
+  "note": "Mean paired ext_r5/R5npx minus R5np, seeds 0,1,2; full-validation old-metric AP.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "mn.loc": {
+  "text": "7,211",
+  "producer": "analysis/mndws_overlap.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": "int,",
+  "note": "Sum mndws/{train,eval,test}/location_match_valtest.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "mn.all": {
+  "text": "17,430",
+  "producer": "analysis/mndws_overlap.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": "int,",
+  "note": "Sum mndws/{train,eval,test}/n; the 46 available TFRecords, not the complete upstream release.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "mn.fire": {
+  "text": "3,526",
+  "producer": "analysis/mndws_overlap.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": "int,",
+  "note": "Sum mndws/{train,eval,test}/same_fire_dropped.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "mn.kept": {
+  "text": "13,811",
+  "producer": "analysis/mndws_overlap.py",
+  "artifact": "reports/text_evidence.json",
+  "fmt": "int,",
+  "note": "Sum mndws/{train,eval,test}/kept; pretraining only.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "params": {
+  "text": "1.93M",
+  "producer": "src/models.py",
+  "artifact": "reports/run_meta.json",
+  "pointer": "/sources/runs~1R5~1s0~1metrics.json/params",
+  "scale": 1e-06,
+  "fmt": ".2f",
+  "suffix": "M",
+  "note": "R5 parameter count in millions.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "seed.noise": {
+  "text": "0.007",
+  "producer": "docs/DECISIONS.md, D-039",
+  "artifact": "docs/DECISIONS.md",
+  "find": "Seed noise: 0.007 AP",
+  "note": "Historical descriptive screening scale, not a new estimate or confidence interval.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "rule.d3": {
+  "text": "+0.008",
+  "producer": "docs/DECISIONS.md, D-038",
+  "artifact": "docs/DECISIONS.md",
+  "find": "paired mean delta >= +0.008 with 3/3 seeds positive",
+  "note": "Pre-fixed screening adoption rule on the paired mean, not a per-seed threshold.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "rule.d2": {
+  "text": "+0.012",
+  "producer": "docs/DECISIONS.md, D-038",
+  "artifact": "docs/DECISIONS.md",
+  "find": "paired mean delta >= +0.012 with at least 2/3 seeds positive",
+  "note": "Alternative pre-fixed screening adoption rule.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "rule.bar": {
+  "text": "0.250",
+  "producer": "docs/DECISIONS.md, D-038",
+  "artifact": "docs/DECISIONS.md",
+  "find": "Absolute single-model bar: 0.250 AP",
+  "note": "Historical rounded bar; the recorded equation was 0.2415 + 0.008, which is 0.2495 before rounding.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "rule.guard": {
+  "text": "0.01",
+  "producer": "docs/DECISIONS.md, D-038",
+  "artifact": "docs/DECISIONS.md",
+  "find": "Operational guard: no drop > 0.01",
+  "note": "Recall@top20% and sector top-1 guard; the recorded user override is disclosed in D-038.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "wind.cos": {
+  "text": "0.04",
+  "producer": "development wind/growth diagnostic",
+  "artifact": null,
+  "original_source": "Development climb/PROGRESS.md:50: daily wind direction barely predicts growth direction (mean cos 0.04); scripts/p6_report.py:T[wind.cos] quotes summary.html mean cosine 0.04",
+  "note": "Archival rounded console diagnostic; raw cosine read not retained. A1_A4_wind.json reports downwind fractions, not this cosine."
+ },
+ "neg.cap": {
+  "text": "−0.006…+0.001",
+  "producer": "historical capacity-screen summary",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[neg.cap], quoting summary.html capacity sweep, 3 seeds: −0.006…+0.001",
+  "note": "Archival summary envelope; exact included-arm definition was not retained. cap_read.json has additional arms outside this envelope, so it is not cited as proof of this range."
+ },
+ "neg.d3": {
+  "text": "−0.030",
+  "producer": "analysis/cap_read.py",
+  "artifact": "analysis/cap_read.json",
+  "fmt": "+.3f",
+  "note": "Mean paired d3 minus ctl confirm AP across seeds 1,2,3.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "neg.resnet": {
+  "text": "−0.018",
+  "producer": "src/train64.py",
+  "artifact": "climb/results.tsv",
+  "fmt": "+.3f",
+  "note": "TSV column 4 (full-validation old-metric AP), mean r34_imnet_x2{,_s1,_s2} minus base{,_s1,_s2}; column 3 is a different subset.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "neg.focal": {
+  "text": "−0.001",
+  "producer": "historical focal-loss screen summary",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[neg.focal], quoting summary.html: Focal loss for 1% positives, 3 seeds, old metric, −0.001",
+  "note": "Archival printed value. The retained results.tsv paired mean does not reproduce it; the mismatch is preserved explicitly rather than attributed to that table."
+ },
+ "neg.reg": {
+  "text": "±0.007",
+  "producer": "historical regularization-screen summary",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[neg.reg], quoting summary.html: Dropout, weight decay, EMA, extra features; single-seed sweeps, old metric; within ±0.007 noise",
+  "note": "Archival descriptive envelope, not a confidence interval or a bound over every retained TSV row."
+ },
+ "neg.stack": {
+  "text": "−0.010",
+  "producer": "analysis/stack_oof.py",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[neg.stack], quoting summary.html: Stacking on train out-of-fold predictions, 5-fold OOF, old metric, −0.010; climb/PROGRESS.md:23 records 0.301–0.304 versus fold ensemble 0.3135",
+  "note": "Archival rounded contrast; fold predictions and the exact selected stack output are not distributed."
+ },
+ "neg.nca": {
+  "text": "−0.05",
+  "producer": "historical NCA screen summary",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[neg.nca], quoting summary.html: Neural cellular automaton (57k params), screen, −0.05",
+  "note": "Archival; exact metric/control pairing behind this rounded summary was not retained. Current TSV rows are not claimed to reproduce it."
+ },
+ "neg.oob": {
+  "text": "−0.030",
+  "producer": "historical out-of-band loss screen summary",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[neg.oob], quoting summary.html: Down-weighted out-of-band loss / 10 km band, screen, −0.030 / −0.008",
+  "note": "Archival; exact metric/control pairing behind the first contrast was not retained."
+ },
+ "neg.km10": {
+  "text": "−0.008",
+  "producer": "historical 10 km screen summary",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[neg.km10], quoting summary.html: Down-weighted out-of-band loss / 10 km band, screen, −0.030 / −0.008",
+  "note": "Archival; exact metric/control pairing behind the second contrast was not retained."
+ },
+ "neg.sec.top1": {
+  "text": "−0.086",
+  "producer": "analysis/sector_read.py",
+  "artifact": "analysis/sector_read.json",
+  "pointer": "/rule/top1_gain",
+  "fmt": "+.3f",
+  "note": "Sector-head top-1 contrast versus reference A.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "neg.sec.ap": {
+  "text": "−0.0045",
+  "producer": "analysis/sector_read.py",
+  "artifact": "analysis/sector_read.json",
+  "pointer": "/rule/band_diff",
+  "fmt": "+.4f",
+  "note": "Sector-head band AP contrast versus reference A.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "neg.edge": {
+  "text": "80",
+  "producer": "historical perimeter diagnostic",
+  "artifact": null,
+  "original_source": "Development climb/PROGRESS.md:142: at 1 km, 81% of fire pixels are perimeter pixels (train; val 79%); scripts/p6_report.py:T[neg.edge] quotes summary.html: 80% of fire pixels are perimeter at 1 km",
+  "note": "Archival coarse description of the 81%/79% reads, not a computed pooled percentage. centre_bias_check.json does not contain perimeter counts."
+ },
+ "na.years": {
+  "text": "2012–2023",
+  "producer": "North America extension release metadata",
+  "artifact": null,
+  "original_source": "Development scripts/p6_report.py:T[na.years], quoting summary.html: NA extension (2012–2023) leaks; climb/PROGRESS.md:33 names NDWS North America 2012–2023",
+  "note": "Archival dataset-coverage quotation; original release metadata is external."
+ },
+ "var.train": {
+  "text": "0.34",
+  "producer": "development selected-checkpoint saved-map read",
+  "artifact": "reports/text_evidence.json",
+  "fmt": ".2f",
+  "note": "Mean r5_train_band/selected_train, selected checkpoints for R5 seeds 0–4, centre-masked training band AP.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ },
+ "var.dev": {
+  "text": "0.24",
+  "producer": "scripts/spread_eval.py",
+  "artifact": "reports/spread/val_rows.json",
+  "fmt": ".2f",
+  "note": "Mean R5/s0..s4/centre/confirm/band_ap; dev_confirm, not full dev.",
+  "refresh": "python -m scripts.refresh_text_numbers"
+ }
+}

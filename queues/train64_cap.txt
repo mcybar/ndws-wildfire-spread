@@ -1,0 +1,32 @@
+# capacity + normalisation sweep on the sp2_bandhv recipe (band loss, hv aug, top-3 avg, hv TTA)
+# ref = WideUNet w32 d4 BN (same arch as small U-Net); width at d4, depth at w32, norm swaps at w32 d4
+cap_ref_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "seed": 1}
+cap_w16_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 16, "depth": 4, "seed": 1}
+cap_w48_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 48, "depth": 4, "seed": 1}
+cap_w64_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 64, "depth": 4, "seed": 1}
+cap_d3_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 3, "seed": 1}
+cap_d5_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 5, "seed": 1}
+cap_d6_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 6, "seed": 1}
+cap_nonorm_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "none", "seed": 1}
+cap_gn_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "gn", "seed": 1}
+cap_ln_s1	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "ln", "seed": 1}
+cap_ref_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "seed": 2}
+cap_w16_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 16, "depth": 4, "seed": 2}
+cap_w48_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 48, "depth": 4, "seed": 2}
+cap_w64_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 64, "depth": 4, "seed": 2}
+cap_d3_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 3, "seed": 2}
+cap_d5_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 5, "seed": 2}
+cap_d6_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 6, "seed": 2}
+cap_nonorm_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "none", "seed": 2}
+cap_gn_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "gn", "seed": 2}
+cap_ln_s2	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "ln", "seed": 2}
+cap_ref_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "seed": 3}
+cap_w16_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 16, "depth": 4, "seed": 3}
+cap_w48_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 48, "depth": 4, "seed": 3}
+cap_w64_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 64, "depth": 4, "seed": 3}
+cap_d3_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 3, "seed": 3}
+cap_d5_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 5, "seed": 3}
+cap_d6_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 6, "seed": 3}
+cap_nonorm_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "none", "seed": 3}
+cap_gn_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "gn", "seed": 3}
+cap_ln_s3	{"aug": "hv", "select": "band", "target": "band", "epochs": 25, "topk_avg": 3, "tta": "hv", "model": "wide", "width": 32, "depth": 4, "norm": "ln", "seed": 3}

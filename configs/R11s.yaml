@@ -1,0 +1,5 @@
+row: R11s
+model: film_unet
+angle_mode: none
+seeds: [0, 1, 2]
+wind_shuffle: true

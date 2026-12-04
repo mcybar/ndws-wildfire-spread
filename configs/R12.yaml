@@ -1,0 +1,4 @@
+row: R12
+model: dualframe_unet
+angle_mode: none
+seeds: [0, 1, 2]

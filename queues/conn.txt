@@ -1,0 +1,28 @@
+# retrain Table 1 models on spotting-filtered labels (conn/data, scripts/filter_spotting.py)
+# run: scripts/run_matrix.sh queues/conn.txt --workers 3 --output conn/runs --data-root "$PWD/conn"
+configs/R5.yaml 0
+configs/R5.yaml 1
+configs/R5.yaml 2
+configs/R4.yaml 0
+configs/R5.yaml 3
+configs/R5.yaml 4
+configs/R6.yaml 0
+configs/R7.yaml 0
+configs/R7b.yaml 0
+configs/R6.yaml 1
+configs/R7.yaml 1
+configs/R7b.yaml 1
+configs/R6.yaml 2
+configs/R7.yaml 2
+configs/R7b.yaml 2
+configs/R11.yaml 0
+configs/R11.yaml 1
+configs/R11.yaml 2
+configs/R5s.yaml 0
+configs/R5s.yaml 1
+configs/R6.yaml 3
+configs/R7.yaml 3
+configs/R7b.yaml 3
+configs/R6.yaml 4
+configs/R7.yaml 4
+configs/R7b.yaml 4

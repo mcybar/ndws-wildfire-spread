@@ -1,0 +1,18 @@
+# centre-bias study arm A vs D on random-offset 48x48 crops (centre-bias pre-flight ratio > 1.5, analysis/centre_bias_check.json)
+# rule fixed before runs: D adopted iff 8-seed ensemble head sector top-1 >= A map top-1 + 0.03 (McNemar p<0.05) and mean band AP >= A - 0.004 (val_confirm)
+cr_A_s1	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":1}
+cr_D_s1	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":1,"sector_aux":0.25}
+cr_A_s2	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":2}
+cr_D_s2	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":2,"sector_aux":0.25}
+cr_A_s3	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":3}
+cr_D_s3	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":3,"sector_aux":0.25}
+cr_A_s4	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":4}
+cr_D_s4	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":4,"sector_aux":0.25}
+cr_A_s5	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":5}
+cr_D_s5	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":5,"sector_aux":0.25}
+cr_A_s6	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":6}
+cr_D_s6	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":6,"sector_aux":0.25}
+cr_A_s7	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":7}
+cr_D_s7	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":7,"sector_aux":0.25}
+cr_A_s8	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":8}
+cr_D_s8	{"aug":"hv","select":"band","target":"band","epochs":15,"topk_avg":3,"tta":"hv","crop":48,"seed":8,"sector_aux":0.25}

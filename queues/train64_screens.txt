@@ -1,0 +1,10 @@
+base	{}
+d4	{"aug":"d4"}
+f_all	{"feats":["slope","upslope","dil","vpd","tile","coord","unk"]}
+f_dil	{"feats":["dil"]}
+f_slope	{"feats":["slope","upslope"]}
+f_vpd	{"feats":["vpd"]}
+f_tile_coord	{"feats":["tile","coord","unk"]}
+ema	{"ema":0.998}
+lr3e-3	{"lr":3e-3}
+wd1e-2	{"wd":1e-2,"dropout":0.2}

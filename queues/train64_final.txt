@@ -1,0 +1,12 @@
+# D-033 (22 Nov): retrain the two frozen 5-seed ensembles with top-3 checkpoints saved (model_topk.pt) so the top-3 construction can run on test.
+# not an experiment: same configs/seeds as sp2_bandhv / cr25_A; the retrained val numbers replace the headline. no adoption decision.
+fin_bandhv_s1	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":1}
+fin_cr25_s1	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":1}
+fin_bandhv_s2	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":2}
+fin_cr25_s2	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":2}
+fin_bandhv_s3	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":3}
+fin_cr25_s3	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":3}
+fin_bandhv_s4	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":4}
+fin_cr25_s4	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":4}
+fin_bandhv_s5	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":5}
+fin_cr25_s5	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","crop":48,"seed":5}

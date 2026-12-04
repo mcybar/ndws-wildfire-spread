@@ -1,0 +1,4 @@
+row: a5_tau3
+angle_mode: tau
+angle_kwargs:
+  tau: 3

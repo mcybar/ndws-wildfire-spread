@@ -1,0 +1,14 @@
+noaug_s0	{"aug":"none","seed":0}
+noaug_s1	{"aug":"none","seed":1}
+noaug_s2	{"aug":"none","seed":2}
+v_s0	{"aug":"v","seed":0}
+v_s1	{"aug":"v","seed":1}
+v_s2	{"aug":"v","seed":2}
+hv_s1	{"aug":"hv","seed":1}
+hv_s2	{"aug":"hv","seed":2}
+hflag_s0	{"aug":"h","feats":["flag"],"seed":0}
+hflag_s1	{"aug":"h","feats":["flag"],"seed":1}
+hflag_s2	{"aug":"h","feats":["flag"],"seed":2}
+hvflag_s0	{"aug":"hv","feats":["flag"],"seed":0}
+hvflag_s1	{"aug":"hv","feats":["flag"],"seed":1}
+hvflag_s2	{"aug":"hv","feats":["flag"],"seed":2}

@@ -1,0 +1,215 @@
+{
+  "decision": "D-015",
+  "frame": "row0=north",
+  "command": ".venv/bin/python -u -m src.baselines",
+  "source_changed": false,
+  "validation": "selection set",
+  "test_metrics_computed": false,
+  "R3_probability_caveat": "balanced-sample probabilities",
+  "runs": {
+    "R1": {
+      "metrics": {
+        "row": "R1",
+        "seed": 0,
+        "git_sha": "7d0ba0c9317c3b5833fcbfccec670b946fb64f7a",
+        "device": "cpu",
+        "wall_s": 10.906305000011344,
+        "epochs": 0,
+        "best_epoch": 0,
+        "params": 0,
+        "config": {
+          "row": "R1",
+          "seed": 0,
+          "limit": null
+        },
+        "val": {
+          "precision": 0.2605216965342695,
+          "recall": 0.18661910053219485,
+          "iou": 0.12199644447842792,
+          "area_ratio": 0.7163284402596644,
+          "f1_at_val_thr": 0.21746315699804072,
+          "ap_pooled": 0.05974415355046459,
+          "ap_new": 0.04554060875637649,
+          "thr": 1.0,
+          "ece": 0.018371456931877497,
+          "brier": 0.018371456931877497,
+          "dae_median_deg": 73.34872073855742,
+          "dae_within45": 0.34545454545454546
+        },
+        "curves": {
+          "epoch": [],
+          "train_loss": [],
+          "val_ap": []
+        },
+        "A7": {
+          "split": "train",
+          "decision": "train persistence sanity check",
+          "precision": 0.3461585447670774,
+          "recall": 0.26257766569948504,
+          "passed": true
+        },
+        "A7_val_reference": {
+          "split": "val",
+          "strict": false,
+          "precision": 0.2605216965342695,
+          "recall": 0.18661910053219485
+        }
+      },
+      "artifacts": {
+        "probs_val.npy": {
+          "shape": [
+            1877,
+            64,
+            64
+          ],
+          "dtype": "float16",
+          "sha256": "840cae00c345b6859b27adabda28a3a733d0dfc2455b3e21dd8744d5b9fbc39f"
+        },
+        "probs_test.npy": {
+          "shape": [
+            1689,
+            64,
+            64
+          ],
+          "dtype": "float16",
+          "sha256": "e2c91130de356b5ab8f3384c3b46e9994995e194d578fd2d359ae5ef4e7ed0b5"
+        }
+      }
+    },
+    "R2": {
+      "metrics": {
+        "row": "R2",
+        "seed": 0,
+        "git_sha": "7d0ba0c9317c3b5833fcbfccec670b946fb64f7a",
+        "device": "cpu",
+        "wall_s": 17.05614008399425,
+        "epochs": 0,
+        "best_epoch": 0,
+        "params": 0,
+        "config": {
+          "row": "R2",
+          "seed": 0,
+          "limit": null,
+          "c": 0.5,
+          "c_grid": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2,
+            3
+          ],
+          "val_ap_grid": [
+            0.05974415355046459,
+            0.06750517054332687,
+            0.0670772813020216,
+            0.06487729774975881,
+            0.062202582057216474,
+            0.057166003170623605
+          ],
+          "tuning_split": "val"
+        },
+        "val": {
+          "precision": 0.2168384441111714,
+          "recall": 0.2649472678714155,
+          "iou": 0.13539010200828816,
+          "area_ratio": 1.2218648264031036,
+          "f1_at_val_thr": 0.23849089712656285,
+          "ap_pooled": 0.06750517054332687,
+          "ap_new": 0.06109894560329475,
+          "thr": 1.0,
+          "ece": 0.023143611961252655,
+          "brier": 0.023143611961252655,
+          "dae_median_deg": 76.8863470546605,
+          "dae_within45": 0.30499468650371947
+        },
+        "curves": {
+          "epoch": [],
+          "train_loss": [],
+          "val_ap": []
+        }
+      },
+      "artifacts": {
+        "probs_val.npy": {
+          "shape": [
+            1877,
+            64,
+            64
+          ],
+          "dtype": "float16",
+          "sha256": "89bc30b182db46465286ac05ea15051df3c531b8402ad53fe3db18a8be233b5e"
+        },
+        "probs_test.npy": {
+          "shape": [
+            1689,
+            64,
+            64
+          ],
+          "dtype": "float16",
+          "sha256": "878829a06c8af59568f78882a63b467a603ebdefa10c0e4f4cfbae09c6c1cab9"
+        }
+      }
+    },
+    "R3": {
+      "metrics": {
+        "row": "R3",
+        "seed": 0,
+        "git_sha": "7d0ba0c9317c3b5833fcbfccec670b946fb64f7a",
+        "device": "cpu",
+        "wall_s": 46.39805216700188,
+        "epochs": 0,
+        "best_epoch": 0,
+        "params": 109,
+        "config": {
+          "row": "R3",
+          "seed": 0,
+          "limit": null,
+          "max_samples": 200000,
+          "n_samples": 200000,
+          "feature_channels": "9 normalized continuous, u/4, v/4, prev",
+          "neighborhood": 3,
+          "padding": 0
+        },
+        "val": {
+          "precision": 0.23618384024052266,
+          "recall": 0.3231280581710431,
+          "iou": 0.15800938018340926,
+          "area_ratio": 1.3681209427451897,
+          "f1_at_val_thr": 0.2728982733428001,
+          "ap_pooled": 0.1114218380907929,
+          "ap_new": 0.12718025906364275,
+          "thr": 0.7367161512374878,
+          "ece": 0.33176625679059346,
+          "brier": 0.14870207511478692,
+          "dae_median_deg": 98.77237031620322,
+          "dae_within45": 0.2744186046511628
+        },
+        "curves": {
+          "epoch": [],
+          "train_loss": [],
+          "val_ap": []
+        }
+      },
+      "artifacts": {
+        "probs_val.npy": {
+          "shape": [
+            1877,
+            64,
+            64
+          ],
+          "dtype": "float16",
+          "sha256": "3b125636a6960d7f3429a9baaf4dbe492f6476be488ef1b3aede35720b9c8b34"
+        },
+        "probs_test.npy": {
+          "shape": [
+            1689,
+            64,
+            64
+          ],
+          "dtype": "float16",
+          "sha256": "2cc4a37bc81a6ac6a40b54804bd5715cfd24d489d9cbec94ae828531eaf97270"
+        }
+      }
+    }
+  }
+}

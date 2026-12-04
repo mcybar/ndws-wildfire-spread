@@ -1,0 +1,194 @@
+{
+  "audit": "A8",
+  "exploratory": true,
+  "frame": "row0=north (D-015)",
+  "definitions": {
+    "northerly": "any positive-speed pixel FROM within 30 degrees of N",
+    "wrap_streak": "northerly pixel AND FROM pixel in [120,240] degrees",
+    "range_gt300": "max(th)-min(th)>300 over positive-speed pixels",
+    "sectors": "eight 45-degree FROM sectors centred on N,NE,E,SE,S,SW,W,NW",
+    "tile_direction": "speed-weighted circular FROM mean",
+    "downwind": "growth within 90 degrees of TO; >=5 new pixels, >=1px displacement"
+  },
+  "limit": null,
+  "splits": {
+    "train": {
+      "n_tiles": 14979,
+      "n_windy_tiles": 14979,
+      "northerly_tiles": 969,
+      "wrap_streak_tiles": 571,
+      "range_gt300_tiles": 123,
+      "wrap_streak_and_range_gt300_tiles": 123,
+      "northerly_pixels": 875054,
+      "opposite_pixels": 31519654,
+      "sector_pixel_counts": {
+        "N": 408700,
+        "NE": 2353962,
+        "E": 5784598,
+        "SE": 8491831,
+        "S": 11771671,
+        "SW": 14555827,
+        "W": 13241625,
+        "NW": 4382016
+      },
+      "sector_tile_counts": {
+        "N": 57,
+        "NE": 538,
+        "E": 1375,
+        "SE": 2033,
+        "S": 3020,
+        "SW": 3692,
+        "W": 3312,
+        "NW": 952
+      },
+      "downwind_by_from_sector": {
+        "N": {
+          "n": 36,
+          "n_downwind": 21,
+          "downwind_fraction": 0.5833333333333334
+        },
+        "NE": {
+          "n": 370,
+          "n_downwind": 189,
+          "downwind_fraction": 0.5108108108108108
+        },
+        "E": {
+          "n": 964,
+          "n_downwind": 475,
+          "downwind_fraction": 0.4927385892116183
+        },
+        "SE": {
+          "n": 1396,
+          "n_downwind": 739,
+          "downwind_fraction": 0.5293696275071633
+        },
+        "S": {
+          "n": 2149,
+          "n_downwind": 1078,
+          "downwind_fraction": 0.501628664495114
+        },
+        "SW": {
+          "n": 2681,
+          "n_downwind": 1426,
+          "downwind_fraction": 0.5318910854158896
+        },
+        "W": {
+          "n": 2497,
+          "n_downwind": 1321,
+          "downwind_fraction": 0.5290348418101722
+        },
+        "NW": {
+          "n": 709,
+          "n_downwind": 388,
+          "downwind_fraction": 0.5472496473906912
+        }
+      },
+      "n_growth_excluded": 4177
+    },
+    "val": {
+      "n_tiles": 1877,
+      "n_windy_tiles": 1877,
+      "northerly_tiles": 82,
+      "wrap_streak_tiles": 48,
+      "range_gt300_tiles": 6,
+      "wrap_streak_and_range_gt300_tiles": 6,
+      "northerly_pixels": 58512,
+      "opposite_pixels": 3889352,
+      "sector_pixel_counts": {
+        "N": 26627,
+        "NE": 347666,
+        "E": 875327,
+        "SE": 1190517,
+        "S": 1278342,
+        "SW": 1984209,
+        "W": 1526325,
+        "NW": 429549
+      },
+      "sector_tile_counts": {
+        "N": 3,
+        "NE": 68,
+        "E": 242,
+        "SE": 290,
+        "S": 306,
+        "SW": 495,
+        "W": 379,
+        "NW": 94
+      },
+      "downwind_by_from_sector": {
+        "N": {
+          "n": 3,
+          "n_downwind": 3,
+          "downwind_fraction": 1.0
+        },
+        "NE": {
+          "n": 37,
+          "n_downwind": 16,
+          "downwind_fraction": 0.43243243243243246
+        },
+        "E": {
+          "n": 179,
+          "n_downwind": 106,
+          "downwind_fraction": 0.5921787709497207
+        },
+        "SE": {
+          "n": 205,
+          "n_downwind": 110,
+          "downwind_fraction": 0.5365853658536586
+        },
+        "S": {
+          "n": 217,
+          "n_downwind": 120,
+          "downwind_fraction": 0.5529953917050692
+        },
+        "SW": {
+          "n": 360,
+          "n_downwind": 196,
+          "downwind_fraction": 0.5444444444444444
+        },
+        "W": {
+          "n": 281,
+          "n_downwind": 133,
+          "downwind_fraction": 0.47330960854092524
+        },
+        "NW": {
+          "n": 65,
+          "n_downwind": 42,
+          "downwind_fraction": 0.6461538461538462
+        }
+      },
+      "n_growth_excluded": 530
+    },
+    "test": {
+      "n_tiles": 1689,
+      "n_windy_tiles": 1689,
+      "northerly_tiles": 197,
+      "wrap_streak_tiles": 112,
+      "range_gt300_tiles": 13,
+      "wrap_streak_and_range_gt300_tiles": 13,
+      "northerly_pixels": 251616,
+      "opposite_pixels": 3459507,
+      "sector_pixel_counts": {
+        "N": 99043,
+        "NE": 302868,
+        "E": 702593,
+        "SE": 980806,
+        "S": 1355890,
+        "SW": 1504678,
+        "W": 1199711,
+        "NW": 749288
+      },
+      "sector_tile_counts": {
+        "N": 14,
+        "NE": 68,
+        "E": 177,
+        "SE": 244,
+        "S": 325,
+        "SW": 389,
+        "W": 307,
+        "NW": 165
+      },
+      "downwind_by_from_sector": null,
+      "downwind_reason": "test labels sealed; input-only audit"
+    }
+  }
+}

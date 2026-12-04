@@ -1,0 +1,25 @@
+# Paper benchmark and wind-study models; R5 is the headline U-Net.
+R1 0
+R2 0
+R3 0
+configs/R4.yaml 0
+configs/R5.yaml 0
+configs/R5.yaml 1
+configs/R5.yaml 2
+configs/R5.yaml 3
+configs/R5.yaml 4
+configs/R6.yaml 0
+configs/R6.yaml 1
+configs/R6.yaml 2
+configs/R6.yaml 3
+configs/R6.yaml 4
+configs/R7.yaml 0
+configs/R7.yaml 1
+configs/R7.yaml 2
+configs/R7.yaml 3
+configs/R7.yaml 4
+configs/R7b.yaml 0
+configs/R7b.yaml 1
+configs/R7b.yaml 2
+configs/R7b.yaml 3
+configs/R7b.yaml 4

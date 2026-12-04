@@ -1,0 +1,6 @@
+joint_np_s0	{"data":"joint","feats":["nopop"],"seed":0}
+joint_np_s1	{"data":"joint","feats":["nopop"],"seed":1}
+nopop_s0	{"feats":["nopop"],"seed":0}
+nopop_s1	{"feats":["nopop"],"seed":1}
+joint_np_s2	{"data":"joint","feats":["nopop"],"seed":2}
+nopop_s2	{"feats":["nopop"],"seed":2}

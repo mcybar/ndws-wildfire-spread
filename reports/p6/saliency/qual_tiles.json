@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "git_sha": "8398426fd02910b919e7a28bcec93afb55f1651e",
+  "cmd": [
+   "scripts/p6_qual.py",
+   "--models",
+   "R5,cr25_A"
+  ],
+  "split": "val_confirm",
+  "models": [
+   "R5",
+   "cr25_A"
+  ],
+  "kind": {
+   "R5": "best",
+   "cr25_A": "top3"
+  }
+ },
+ "rule": "eligible = val_confirm tiles with >= 20 positives in the F64 centre target; per-tile AP of the R5 best-epoch ensemble; sorted ascending, ties by tile index; positions floor(q*(n-1)) for q = 0.1, 0.5, 0.9 (p10, p50, p90); then the eligible tile with the largest wind (src.data.tile_speed) not already taken (windy)",
+ "n_eligible": 280,
+ "tiles": [
+  {
+   "idx": 1709,
+   "role": "p10",
+   "tile_ap": 0.15190089000486506,
+   "n_new": 30,
+   "wind": 6.353160858154297
+  },
+  {
+   "idx": 113,
+   "role": "p50",
+   "tile_ap": 0.3111255511761219,
+   "n_new": 98,
+   "wind": 3.6058566570281982
+  },
+  {
+   "idx": 1035,
+   "role": "p90",
+   "tile_ap": 0.6134555520272382,
+   "n_new": 42,
+   "wind": 3.1683244705200195
+  },
+  {
+   "idx": 1663,
+   "role": "windy",
+   "tile_ap": 0.1692034242477109,
+   "n_new": 25,
+   "wind": 6.451828956604004
+  }
+ ]
+}

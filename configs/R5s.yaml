@@ -1,0 +1,5 @@
+row: R5s
+model: small_unet
+angle_mode: none
+seeds: [0, 1, 2]
+wind_shuffle: true

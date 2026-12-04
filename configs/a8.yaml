@@ -1,0 +1,4 @@
+row: a8
+angle_mode: jitter
+angle_kwargs:
+  delta: 15

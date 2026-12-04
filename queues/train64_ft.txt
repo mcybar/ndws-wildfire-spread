@@ -1,0 +1,5 @@
+# fine-tune pre_mndws_s{k} on NDWS with the exact cr25_A recipe (only init differs). rule fixed before runs:
+# adopt iff paired single-seed band AP (val_confirm, 48x48 windows) vs cr25_A_s{k} >= +0.008 on 3/3 seeds or >= +0.012 on 2/3
+ft_mndws_s1	{"aug":"hv","select":"band","target":"band","crop":48,"epochs":25,"topk_avg":3,"tta":"hv","seed":1,"init":"climb/runs/pre_mndws_s1/model.pt"}
+ft_mndws_s2	{"aug":"hv","select":"band","target":"band","crop":48,"epochs":25,"topk_avg":3,"tta":"hv","seed":2,"init":"climb/runs/pre_mndws_s2/model.pt"}
+ft_mndws_s3	{"aug":"hv","select":"band","target":"band","crop":48,"epochs":25,"topk_avg":3,"tta":"hv","seed":3,"init":"climb/runs/pre_mndws_s3/model.pt"}

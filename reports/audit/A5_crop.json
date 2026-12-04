@@ -1,0 +1,26 @@
+{
+  "train": {
+    "side_px": 45,
+    "fire_px": 658270,
+    "lost_fire_px": 90563,
+    "lost_pct": 13.757728591611345,
+    "convention": "original pixel centres in rotated centred half-open square",
+    "frame": "row0=north (flipped from HF mirror, D-015)"
+  },
+  "val": {
+    "side_px": 45,
+    "fire_px": 102594,
+    "lost_fire_px": 14737,
+    "lost_pct": 14.364387780961849,
+    "convention": "original pixel centres in rotated centred half-open square",
+    "frame": "row0=north (flipped from HF mirror, D-015)"
+  },
+  "test": {
+    "side_px": 45,
+    "fire_px": null,
+    "lost_fire_px": null,
+    "lost_pct": null,
+    "reason": "test labels sealed until make_tables.py after TEST-UNSEAL",
+    "frame": "row0=north (flipped from HF mirror, D-015)"
+  }
+}

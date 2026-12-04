@@ -1,0 +1,3 @@
+# bandhv seeds 4-5 for a 5-seed final ensemble (same config as q_spread2.txt)
+sp2_bandhv_s4	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":4}
+sp2_bandhv_s5	{"aug":"hv","select":"band","target":"band","epochs":25,"topk_avg":3,"tta":"hv","seed":5}
